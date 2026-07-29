@@ -9,7 +9,8 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://yaar-adarsh.vercel.app/"
+      "https://yaar-adarsh.vercel.app/",
+      "https://mail-backend-red.vercel.app/"
     ],
     credentials: true,
   })
