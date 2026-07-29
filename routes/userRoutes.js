@@ -62,7 +62,7 @@ router.post("/contact", async (req, res) => {
                 <blockquote>${message}</blockquote>
 
                 <br>
-                <p>Regards,<br>Bharti</p>
+                <p>Regards,<br>Adarsh</p>
             `,
       }),
     ]);
