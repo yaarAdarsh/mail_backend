@@ -10,7 +10,8 @@ app.use(
     origin: [
       "http://localhost:5173",
       "https://yaar-adarsh.vercel.app",
-      "https://mail-backend-red.vercel.app"
+      "https://mail-backend-red.vercel.app",
+      "http://localhost:3000"
     ],
     credentials: true,
   })
