@@ -8,10 +8,10 @@ const app = express();
 app.use(
   cors({
     origin: [
-      "http://localhost:5173",
       "https://yaar-adarsh.vercel.app",
       "https://mail-backend-red.vercel.app",
-      "http://localhost:3000"
+      "http://localhost:3000",
+      "https://adarsh-sahu.vercel.app/"
     ],
     credentials: true,
   })
