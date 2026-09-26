@@ -11,7 +11,7 @@ app.use(
       "https://yaar-adarsh.vercel.app",
       "https://mail-backend-red.vercel.app",
       "http://localhost:3000",
-      "https://adarsh-sahu.vercel.app/"
+      "https://adarsh-sahu.vercel.app"
     ],
     credentials: true,
   })
